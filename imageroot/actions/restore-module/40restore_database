@@ -32,7 +32,7 @@ podman run \
   --interactive \
   --network=none \
   --volume=./initdb.d:/docker-entrypoint-initdb.d:z \
-  --volume mysql-data:/var/lib/mysql/:Z \
+  --volume mysql-data:/var/lib/mysql/:z \
   --env MARIADB_ROOT_PASSWORD=Nethesis,1234 \
   --env MARIADB_DATABASE=clamscan \
   --env MARIADB_USER=clamscan \

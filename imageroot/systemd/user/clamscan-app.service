@@ -21,8 +21,8 @@ ExecStartPre=-runagent discover-smarthost
 ExecStart=/usr/bin/podman run --conmon-pidfile %t/clamscan-app.pid \
     --cidfile %t/clamscan-app.ctr-id --cgroups=no-conmon \
     --pod-id-file %t/clamscan.pod-id --replace -d --name  clamscan-app \
-    --volume clamscan-app:/var/www/html/:Z \
-    --volume ./tmp:/tmp:Z \
+    --volume clamscan-app:/var/www/html/:z \
+    --volume ./tmp:/tmp:z \
     --env=MARIADB_* \
     --env MARIADB_DB_TYPE=mysql \
     --env MARIADB_DB_HOST=127.0.0.1 \
